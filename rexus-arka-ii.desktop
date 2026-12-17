@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Rexus Arka II
+Comment=Configure Rexus Arka II (RX-107) mouse
+Exec=arka-gui
+Icon=input-mouse
+Categories=Settings;HardwareSettings;

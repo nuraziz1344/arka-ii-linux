@@ -1,0 +1,4 @@
+# Rexus Arka II (RX-107): Wireless Receiver (248a:fa02), Wired USB-C (248a:fb01), Legacy Wired (248a:5b49)
+KERNEL=="hidraw*", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="fa02", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="fb01", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="5b49", MODE="0660", TAG+="uaccess"
